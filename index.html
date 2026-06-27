@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cerry Cardi — Cozy & Cute Cardigan</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,600;0,700;1,300&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-wrap">
+      <a href="#" class="brand-logo">
+        <span class="logo-icon">🌸</span>
+        <span class="logo-name">Cerry Cardi</span>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#katalog">Katalog</a></li>
+        <li><a href="#keunggulan">Keunggulan</a></li>
+        <li><a href="#testimoni">Review</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a href="https://wa.me/081510264626?text=Halo%20Cerry%20Cardi!%20Saya%20mau%20order" class="btn-wa" target="_blank">
+        💬 Chat WA
+      </a>
+      <button class="burger" id="burger">☰</button>
+    </div>
+    <ul class="mob-nav" id="mobNav">
+      <li><a href="#home" onclick="closeBurger()">Home</a></li>
+      <li><a href="#katalog" onclick="closeBurger()">Katalog</a></li>
+      <li><a href="#keunggulan" onclick="closeBurger()">Keunggulan</a></li>
+      <li><a href="#testimoni" onclick="closeBurger()">Review</a></li>
+      <li><a href="#faq" onclick="closeBurger()">FAQ</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-left">
+      <div class="hero-tag">✦ New Collection 2025</div>
+      <h1>Cozy Cardigan<br>untuk Hari-hari<br><span>yang <em>Manis</em></span></h1>
+      <p>Nyaman dipakai manis dilihat cocok untuk semua suasana dari cardigan kami.</p>
+      <div class="hero-actions">
+        <a href="#katalog" class="btn-pink">Lihat Koleksi</a>
+        <a href="https://wa.me/6284567891098" class="btn-outline" target="_blank">Order Sekarang</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>500+</strong><span>Happy Customers</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>20+</strong><span>Pilihan Warna</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>4.9★</strong><span>Rating</span></div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-img-box">
+        <img src="logo.jpeg" alt="Cerry Cardi Hero" onerror="this.style.display='none'">
+        <div class="hero-img-placeholder"><br></div>
+        <div class="floating-card card1">
+          <span>🌸</span> Bahan Premium
+        </div>
+        <div class="floating-card card2">
+          <span>📦</span> Free Ongkir
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="ticker">
+    <div class="ticker-track">
+      <span>🌸 Cardigan Knit</span>
+      <span>✨ Bahan Lembut</span>
+      <span>💕 Free Ongkir</span>
+      <span>🎀 Ukuran S–XL</span>
+      <span>🌷 20+ Warna</span>
+      <span>💬 Order via WA</span>
+      <span>🌸 Cardigan Cute</span>
+      <span>✨ Bahan Lembut</span>
+      <span>💕 Free Ongkir</span>
+      <span>🎀 Ukuran S–XL</span>
+      <span>🌷 20+ Warna</span>
+      <span>💬 Order via WA</span>
+    </div>
+  </div>
+
+  <!-- KATALOG -->
+  <section class="katalog" id="katalog">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag-label">Our Products</span>
+        <h2>Katalog <em>Cerry Cardi</em></h2>
+        <p>Semua cardigan dibuat dengan bahan rajut pilihan, nyaman & tahan lama</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs">
+        <button class="tab active" onclick="filterProduct('all', this)">Semua</button>
+        <button class="tab" onclick="filterProduct('knit', this)">Knit</button>
+        <button class="tab" onclick="filterProduct('cropped', this)">Cropped</button>
+        <button class="tab" onclick="filterProduct('oversized', this)">Oversized</button>
+      </div>
+
+      <div class="prod-grid" id="prodGrid">
+
+        <!-- Produk 1 -->
+        <div class="prod-card reveal" data-cat="knit">
+          <div class="prod-img">
+            <img src="poto 1.jpeg" alt="Cherry Knit Cardi" onerror="this.style.display='none'">
+            <div class="prod-placeholder"><br></div>
+            <span class="badge-tag new"></span>
+            <div class="prod-overlay">
+              <a href="https://wa.me/081510264626?text=Halo!%20Saya%20mau%20order%20Cherry%20Knit%20Cardi" target="_blank">Order via WA</a>
+            </div>
+          </div>
+          <div class="prod-body">
+            <span class="prod-cat">Knit</span>
+            <h3>Knit Cardi</h3>
+            <p>Cardigan dengan warna yang pink soft halus, hangat & cute.</p>
+            <div class="prod-foot">
+              <span class="harga">Rp 195.000</span>
+              <div class="color-dots">
+                <span style="background:#f9b8c0"></span>
+                <span style="background:#fde8d0"></span>
+                <span style="background:#d4b8f9"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produk 2 -->
+        <div class="prod-card reveal" data-cat="cropped">
+          <div class="prod-img">
+            <img src="poto 5.jpeg" alt="Petal Cropped Cardi" onerror="this.style.display='none'">
+            <div class="prod-placeholder"><br></div>
+            <span class="badge-tag best"></span>
+            <div class="prod-overlay">
+              <a href="https://wa.me/081510264626?text=Halo!%20Saya%20mau%20order%20Petal%20Cropped%20Cardi" target="_blank">Order via WA</a>
+            </div>
+          </div>
+          <div class="prod-body">
+            <span class="prod-cat">Cropped</span>
+            <h3>Cropped Cardi</h3>
+            <p>Cardigan yang cocok dipadu dengan dress.</p>
+            <div class="prod-foot">
+              <span class="harga">Rp 175.000</span>
+              <div class="color-dots">
+                <span style="background:#f9b8c0"></span>
+                <span style="background:#b8e0f9"></span>
+                <span style="background:#b8f9c8"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produk 3 -->
+        <div class="prod-card reveal" data-cat="oversized">
+          <div class="prod-img">
+            <img src="poto 2.jpeg" alt="Blossom Oversized Cardi" onerror="this.style.display='none'">
+            <div class="prod-placeholder"><br></div>
+            <div class="prod-overlay">
+              <a href="https://wa.me/081510264626?text=Halo!%20Saya%20mau%20order%20Blossom%20Oversized%20Cardi" target="_blank">Order via WA</a>
+            </div>
+          </div>
+          <div class="prod-body">
+            <span class="prod-cat">Oversized</span>
+            <h3>Oversized Cardi</h3>
+            <p>Cardigan panjang longgar, aesthetic & perfect untuk OOTD.</p>
+            <div class="prod-foot">
+              <span class="harga">Rp 225.000</span>
+              <div class="color-dots">
+                <span style="background:#f9d4b8"></span>
+                <span style="background:#f9b8e8"></span>
+                <span style="background:#c8b8f9"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produk 4 -->
+        <div class="prod-card reveal" data-cat="knit">
+          <div class="prod-img">
+            <img src="poto 7.jpeg" alt="Rosy Ribbed Cardi" onerror="this.style.display='none'">
+            <div class="prod-placeholder"><br></div>
+            <span class="badge-tag new"></span>
+            <div class="prod-overlay">
+              <a href="https://wa.me/081510264626?text=Halo!%20Saya%20mau%20order%20Rosy%20Ribbed%20Cardi" target="_blank">Order via WA</a>
+            </div>
+          </div>
+          <div class="prod-body">
+            <span class="prod-cat">Knit</span>
+            <h3>Rosy Ribbed Cardi</h3>
+            <p>Cardigan ribbed tekstur vertikal, slim fit & elegan.</p>
+            <div class="prod-foot">
+              <span class="harga">Rp 210.000</span>
+              <div class="color-dots">
+                <span style="background:#f9b8c0"></span>
+                <span style="background:#f5f5f5"></span>
+                <span style="background:#3a3330"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produk 5 -->
+        <div class="prod-card reveal" data-cat="cropped">
+          <div class="prod-img">
+            <img src="poto 8.jpeg" alt="Sweetie Button Cardi" onerror="this.style.display='none'">
+            <div class="prod-placeholder"><br></div>
+            <span class="badge-tag best"></span>
+            <div class="prod-overlay">
+              <a href="https://wa.me/081510264626?text=Halo!%20Saya%20mau%20order%20Sweetie%20Button%20Cardi" target="_blank">Order via WA</a>
+            </div>
+          </div>
+          <div class="prod-body">
+            <span class="prod-cat">Cropped</span>
+            <h3>Sweetie Button Cardi</h3>
+            <p>Cardigan kancing depan lucu, tampilan manis & girly.</p>
+            <div class="prod-foot">
+              <span class="harga">Rp 185.000</span>
+              <div class="color-dots">
+                <span style="background:#f9b8c0"></span>
+                <span style="background:#fde8d0"></span>
+                <span style="background:#b8f9f0"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produk 6 -->
+        <div class="prod-card reveal" data-cat="oversized">
+          <div class="prod-img">
+            <img src="poto 9.jpeg" alt="Dreamy Long Cardi" onerror="this.style.display='none'">
+            <div class="prod-placeholder"><br></div>
+            <div class="prod-overlay">
+              <a href="https://wa.me/081510264626?text=Halo!%20Saya%20mau%20order%20Dreamy%20Long%20Cardi" target="_blank">Order via WA</a>
+            </div>
+          </div>
+          <div class="prod-body">
+            <span class="prod-cat">Oversized</span>
+            <h3>Dreamy Long Cardi</h3>
+            <p>Cardigan panjang, dreamy & cocok buat layering.</p>
+            <div class="prod-foot">
+              <span class="harga">Rp 245.000</span>
+              <div class="color-dots">
+                <span style="background:#f9b8c0"></span>
+                <span style="background:#d4f9b8"></span>
+                <span style="background:#b8c8f9"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- KEUNGGULAN -->
+  <section class="keunggulan" id="keunggulan">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag-label">Why Cerry Cardi?</span>
+        <h2>Kenapa Pilih <em>Kami?</em></h2>
+      </div>
+      <div class="unggulan-grid">
+        <div class="unggulan-card reveal">
+          <div class="ung-icon">🧶</div>
+          <h3>Bahan Premium</h3>
+          <p>Bahan rajut pilihan, lembut di kulit, tidak mudah luntur & tahan lama.</p>
+        </div>
+        <div class="unggulan-card reveal">
+          <div class="ung-icon">🎨</div>
+          <h3>20+ Pilihan Warna</h3>
+          <p>Tersedia lebih dari 20 warna pastel & netral untuk sesuai mood kamu.</p>
+        </div>
+        <div class="unggulan-card reveal">
+          <div class="ung-icon">📏</div>
+          <h3>Ukuran S hingga XL</h3>
+          <p>Tersedia size S, M, L, XL. Konsultasi size gratis via WhatsApp.</p>
+        </div>
+        <div class="unggulan-card reveal">
+          <div class="ung-icon">📦</div>
+          <h3>Packaging Cantik</h3>
+          <p>Dikemas dalam box cantik bertema cherry, siap jadi hadiah!</p>
+        </div>
+        <div class="unggulan-card reveal">
+          <div class="ung-icon">🚚</div>
+          <h3>Free Ongkir</h3>
+          <p>Gratis ongkos kirim untuk pembelian minimal Rp 200.000.</p>
+        </div>
+        <div class="unggulan-card reveal">
+          <div class="ung-icon">💬</div>
+          <h3>Respon Cepat</h3>
+          <p>CS kami aktif setiap hari 08.00–21.00 WIB via WhatsApp.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONI -->
+  <section class="testimoni" id="testimoni">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag-label">Customer Reviews</span>
+        <h2>Kata Mereka <em>🌸</em></h2>
+      </div>
+      <div class="testi-wrap">
+        <div class="testi-slide" id="testiSlide">
+
+          <div class="testi-item">
+            <div class="testi-stars">★★★★★</div>
+            <p>"Cardigannya gemesss banget! Bahannya lembut, nggak gerah, dan warnanya persis kayak foto. Udah order 2x!"</p>
+            <div class="testi-user">
+              <div class="testi-av">RA</div>
+              <div>
+                <strong>Rara A.</strong>
+                <span>📍 Jakarta</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-item">
+            <div class="testi-stars">★★★★★</div>
+            <p>"Packagingnya cantik banget kayak hadiah! Cardigannya juga sesuai ekspektasi, hangat dan nyaman."</p>
+            <div class="testi-user">
+              <div class="testi-av">FN</div>
+              <div>
+                <strong>Fina N.</strong>
+                <span>📍 Bandung</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-item">
+            <div class="testi-stars">★★★★★</div>
+            <p>"CS-nya ramah banget, sabar bales chat. Pengirimannya juga cepet & aman. Highly recommended!"</p>
+            <div class="testi-user">
+              <div class="testi-av">SL</div>
+              <div>
+                <strong>Sella L.</strong>
+                <span>📍 Surabaya</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="testi-nav">
+          <button onclick="prevTesti()" class="tnav">‹</button>
+          <div class="testi-dots" id="testiDots">
+            <span class="tdot active"></span>
+            <span class="tdot"></span>
+            <span class="tdot"></span>
+          </div>
+          <button onclick="nextTesti()" class="tnav">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag-label">FAQ</span>
+        <h2>Pertanyaan <em>Umum</em></h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Apakah cardigan bisa dicuci dengan mesin cuci?
+            <span class="faq-arrow">›</span>
+          </button>
+          <div class="faq-a">
+            <p>Disarankan dicuci dengan tangan atau mode gentle di mesin cuci dengan air dingin. Jangan diperas terlalu kuat agar serat rajut tidak rusak.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Berapa lama proses pengiriman?
+            <span class="faq-arrow">›</span>
+          </button>
+          <div class="faq-a">
+            <p>Pesanan diproses 1–2 hari kerja setelah pembayaran dikonfirmasi. Pengiriman memakan waktu 2–5 hari kerja tergantung lokasi.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Apakah bisa request warna yang tidak ada di katalog?
+            <span class="faq-arrow">›</span>
+          </button>
+          <div class="faq-a">
+            <p>Bisa! Chat kami via WhatsApp dan kami akan cek ketersediaan warna yang kamu inginkan.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Apakah ada garansi produk?
+            <span class="faq-arrow">›</span>
+          </button>
+          <div class="faq-a">
+            <p>Ya! Kami memberikan garansi 7 hari untuk produk cacat produksi. Foto produk dan hubungi kami via WhatsApp.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-box">
+        <h2>Siap Tampil Cute<br>dengan <em>Cerry Cardi?</em> 🌸</h2>
+        <p>Order sekarang via WhatsApp dan dapatkan free ongkir untuk pembelian pertama!</p>
+        <a href="https://wa.me/081510264626?text=Halo%20Cerry%20Cardi!%20Saya%20mau%20order" class="btn-pink" target="_blank">💬 Order via WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo" style="margin-bottom:12px">
+            <span class="logo-icon">🌸</span>
+            <span class="logo-name">Cerry Cardi</span>
+          </div>
+          <p>Cozy & Cute Cardigan untuk hari-hari yang manis. 💕</p>
+        </div>
+        <div class="footer-col">
+          <h4>Menu</h4>
+          <a href="#home">Home</a>
+          <a href="#katalog">Katalog</a>
+          <a href="#keunggulan">Keunggulan</a>
+          <a href="#testimoni">Review</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div class="footer-col">
+          <h4>Kontak</h4>
+          <a href="https://wa.me/081510264626" target="_blank">📱 WhatsApp</a>
+          <a href="https://instagram.com/cerrycardi" target="_blank">📸 Instagram</a>
+          <p>⏰ 08.00 – 21.00 WIB</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Cerry Cardi. Made with 🌸 & 💕</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
